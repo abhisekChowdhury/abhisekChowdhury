@@ -29,6 +29,7 @@ MS in Information Systems, University of Washington. Now building AI application
 
 ### Full-Stack and Mobile Apps
 
+- **[Personal Portfolio](https://github.com/abhisekChowdhury/abhisekChowdhury.github.io)** - My personal website consisting of projects, skills, and a contact form. (Live: https://abhisekchowdhury.github.io/)
 - **[Used Tire Shop Website](https://github.com/abhisekChowdhury/university-used-tires)** - A website for a non-profit used tire shop, built for a Master's business competition
 - **[Context Switch](https://github.com/abhisekChowdhury/context-switch)** - An iOS app that tracks deep work, focus sessions, and meeting load, built with Swift 6, SwiftUI, and WidgetKit
 - **[Chore Calendar](https://github.com/abhisekChowdhury/calendar)** - A full-stack chore scheduling app with recurring chores on a calendar, built with React, TypeScript, Express, and SQLite
